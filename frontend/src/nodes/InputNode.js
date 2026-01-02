@@ -10,20 +10,29 @@ export const InputNode = ({ id, data }) => {
 
   return (
     <BaseNode
-      title="Input"
-      outputs={[{ id: `${id}-value` }]}
-    >
-      <label>
-        Name:
-        <input value={name} onChange={(e) => setName(e.target.value)} />
-      </label>
-      <label>
-        Type:
-        <select value={type} onChange={(e) => setType(e.target.value)}>
-          <option value="Text">Text</option>
-          <option value="File">File</option>
-        </select>
-      </label>
-    </BaseNode>
+  title="Input"
+  outputs={[{ id: `${id}-value` }]}
+>
+  <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
+    <label style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
+      <span>Name</span>
+      <input
+        value={name}
+        onChange={(e) => setName(e.target.value)}
+      />
+    </label>
+
+    <label style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
+      <span>Type</span>
+      <select
+        value={type}
+        onChange={(e) => setType(e.target.value)}
+      >
+        <option value="Text">Text</option>
+        <option value="File">File</option>
+      </select>
+    </label>
+  </div>
+</BaseNode>
   );
 };

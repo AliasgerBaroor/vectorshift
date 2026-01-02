@@ -11,6 +11,11 @@ export const PipelineToolbar = () => {
                 <DraggableNode type='llm' label='LLM' />
                 <DraggableNode type='customOutput' label='Output' />
                 <DraggableNode type='text' label='Text' />
+                <DraggableNode type='math' label='Math' />
+                <DraggableNode type='delay' label='Delay' />
+                <DraggableNode type='boolean' label='Boolean' />
+                <DraggableNode type='logger' label='Logger' />
+                <DraggableNode type='apiInput' label='API Input' />
             </div>
         </div>
     );
